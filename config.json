@@ -1,0 +1,19 @@
+{
+  "xlsxPath": "input/year11.xlsx",
+  "sheetName": "",
+  "outputDir": "output",
+
+  "outputDocx": true,
+  "outputPdf": true,
+
+  "sofficePath": "C:\\\\Program Files\\\\LibreOffice\\\\program\\\\soffice.exe",
+
+  "studentIdColumn": "Student ID",
+  "fileNameColumns": ["Preferred Last name", "Preferred First name", "Student ID"],
+
+  "baseTemplate": "templates/base.docx",
+
+  "subjects": [
+    { "name": "Hanes", "template": "templates/subjects/Hanes.docx" }
+  ]
+}

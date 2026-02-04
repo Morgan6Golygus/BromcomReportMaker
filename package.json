@@ -1,0 +1,16 @@
+{
+  "name": "report-generator",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "src/generate.js",
+  "scripts": {
+    "generate": "node src/generate.js"
+  },
+  "dependencies": {
+    "docx-merger": "^1.2.0",
+    "docxtemplater": "^3.52.0",
+    "exceljs": "^4.4.0",
+    "jszip": "^2.6.1",
+    "pizzip": "^3.1.7"
+  }
+}
