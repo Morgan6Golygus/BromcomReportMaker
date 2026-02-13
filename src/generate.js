@@ -66,7 +66,6 @@ async function main() {
   let skipped = 0;
 
   for (const row of rows) {
-    // ✅ Skip junk rows that aren't real students (fixes "Count_ 1 - Count_ 1 - Count_ 1")
     if (!isMeaningfulValue(row[config.studentIdColumn])) {
       skipped++;
       continue;
